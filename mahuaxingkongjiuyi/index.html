@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花星空九一麻花传剧原创mv_原创MV制作团队_麻花星空九一作品集</title>
+<meta name="description" content="麻花星空九一麻花传剧原创mv官方站，展示麻花传剧原创MV完整片单、幕后制作花絮、主创访谈与放映预约信息，专注剧情向原创音乐影像创作。">
+<meta name="keywords" content="麻花星空九一,麻花传剧,原创mv,原创音乐影像,剧情MV,星野影像">
+<link rel="canonical" href="https://www.mahuaxingkong91.com/">
+<meta property="og:title" content="麻花星空九一麻花传剧原创mv">
+<meta property="og:description" content="麻花传剧原创MV官方展映站，收录剧情向原创音乐影像、幕后花絮与主创访谈。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"麻花星空九一",
+  "url":"https://www.mahuaxingkong91.com/",
+  "logo":"https://www.mahuaxingkong91.com/logo.png",
+  "description":"麻花星空九一麻花传剧原创MV制作团队，专注剧情向原创音乐影像创作与展映。",
+  "foundingDate":"2016",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"杭州"},
+  "sameAs":["https://www.mahuaxingkong91.com/works"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"麻花星空九一",
+  "url":"https://www.mahuaxingkong91.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mahuaxingkong91.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1b1f2e;
+  --ink-soft:#4a5268;
+  --brand:#3b3fd6;
+  --brand-2:#7b4dff;
+  --accent:#ffb64d;
+  --bg:#f4f5fb;
+  --card:#ffffff;
+  --line:#e2e5f1;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(27,31,46,.08);
+  --shadow-lg:0 18px 48px rgba(59,63,214,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+::selection{background:var(--brand);color:#fff}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2),var(--accent));z-index:99;transition:width .1s linear}
+
+/* 头部 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,245,251,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#9b7bff,#3b3fd6 60%,#1b1f2e);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(59,63,214,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:.12em}
+.menu{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.menu a{
+  display:inline-block;padding:.42rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .22s,color .22s,transform .22s;
+}
+.menu a:hover,.menu a:focus-visible{background:#e9ebff;color:var(--brand);transform:translateY(-1px)}
+.menu a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(123,77,255,.20),transparent 62%);pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;left:-12vw;bottom:-18vw;width:48vw;height:48vw;
+  background:radial-gradient(circle,rgba(255,182,77,.22),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  color:var(--brand);background:#e9ebff;padding:.35rem .9rem;border-radius:999px;font-weight:700;
+}
+h1{font-size:clamp(1.85rem,4.4vw,3.1rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:-.01em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--ink-soft);font-size:1.05rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;
+  border:1px solid transparent;font-weight:700;font-size:.96rem;transition:.25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow-lg)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 22px 46px rgba(59,63,214,.32)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-3px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:26px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:var(--card);border-radius:16px;padding:.8rem 1.1rem;
+  box-shadow:var(--shadow);display:flex;gap:.8rem;align-items:center;font-size:.84rem;
+}
+.hero-badge b{display:block;font-size:1.25rem;color:var(--brand);line-height:1.1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.6rem,1.6vw,1.2rem);margin-top:clamp(2rem,4vw,3rem)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem;transition:.25s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd3f5}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.8rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:44em;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.sec-head .tag{font-size:.78rem;letter-spacing:.2em;color:var(--brand-2);font-weight:700}
+.sec-head h2{font-size:clamp(1.5rem,3.1vw,2.15rem);margin:.5rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.alt{background:linear-gradient(180deg,#eef0fb,#f4f5fb)}
+
+/* 作品筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  padding:.48rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:.88rem;color:var(--ink-soft);transition:.22s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,63,214,.28)}
+.grid-works{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfd3f5}
+.work figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#e7e9f6}
+.work figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover figure img{transform:scale(1.06)}
+.work .dur{
+  position:absolute;right:.7rem;bottom:.7rem;background:rgba(27,31,46,.78);color:#fff;
+  font-size:.74rem;padding:.15rem .55rem;border-radius:8px;letter-spacing:.04em;
+}
+.work-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work h3{margin:0;font-size:1.06rem;line-height:1.45}
+.work .meta{font-size:.82rem;color:var(--ink-soft)}
+.work p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.work-tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.work-tags span{font-size:.72rem;background:#eef0fb;color:var(--brand);padding:.16rem .6rem;border-radius:999px}
+.work-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.35rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.34rem .8rem;font-size:.82rem;color:var(--ink-soft);transition:.22s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.icon-btn.on{background:#fff4e4;border-color:var(--accent);color:#a86400}
+.icon-btn.like.on{background:#ffecec;border-color:#ff6b6b;color:#d43b3b}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 幕后花絮 */
+.spotlight{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.spotlight figure{margin:0;position:relative}
+.spotlight img{border-radius:22px;box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover}
+.spotlight figcaption{
+  margin-top:.9rem;font-size:.85rem;color:var(--ink-soft);border-left:3px solid var(--accent);padding-left:.8rem;
+}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.15rem 2.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;font-size:.98rem}
+.timeline span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 主创 */
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.member{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;transition:.28s}
+.member:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.member img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.member .mb{padding:1rem .9rem 1.2rem}
+.member h3{margin:0 0 .2rem;font-size:1.02rem}
+.member .role{font-size:.82rem;color:var(--brand);font-weight:700}
+.member p{font-size:.86rem;color:var(--ink-soft);margin:.5rem 0 .8rem}
+.small-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .95rem;font-size:.82rem;
+  color:var(--ink-soft);transition:.22s;
+}
+.small-btn:hover{border-color:var(--brand);color:var(--brand)}
+
+/* 数据 / 观点 */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.quote{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem 1.4rem;border:1px solid var(--line);
+  position:relative;transition:.28s;
+}
+.quote:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd3f5}
+.quote::before{content:"“";font-size:3.4rem;line-height:1;color:#d6d9f8;position:absolute;top:.4rem;right:1rem;font-family:Georgia,serif}
+.quote p{margin:0 0 .9rem;font-size:.95rem}
+.quote cite{font-style:normal;font-size:.82rem;color:var(--ink-soft)}
+.attr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.6rem}
+.attr{background:linear-gradient(135deg,#1b1f2e,#2b3150);color:#e8eaf6;border-radius:var(--radius);padding:1.3rem}
+.attr b{display:block;font-size:1.6rem;color:var(--accent);line-height:1.2}
+.attr span{font-size:.86rem;opacity:.86}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;transition:.28s}
+.news-item:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd3f5}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em}
+.news-item h3{margin:.5rem 0 .5rem;font-size:1.05rem;line-height:1.5}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.copy-link{margin-top:.9rem}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;
+  padding:1rem 1.2rem;background:none;border:0;font-weight:700;font-size:1rem;color:var(--ink);
+}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#eef0fb;color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* 预约 / CTA */
+.cta{
+  background:linear-gradient(135deg,#232a4d,#3b3fd6 55%,#7b4dff);
+  color:#fff;border-radius:28px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:0 0 .8rem;line-height:1.35}
+.cta p{color:#dfe2ff;margin:0 0 1.4rem;font-size:.97rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 220px;padding:.8rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.32);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.form-row input::placeholder{color:#cfd3ff}
+.form-row input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.2)}
+.form-msg{font-size:.86rem;margin-top:.7rem;min-height:1.2em;color:var(--accent)}
+.cta-side{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1.4rem}
+.cta-side h3{margin:0 0 .8rem;font-size:1.05rem}
+.cta-side ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:#e4e6ff;line-height:1.9}
+
+/* 页脚 */
+.footer{background:#161a27;color:#c3c7dd;padding:clamp(2.4rem,5vw,3.4rem) 0 1.6rem;margin-top:clamp(2rem,4vw,3rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em}
+.footer a{display:block;padding:.22rem 0;font-size:.9rem;color:#aab0cb;transition:.2s}
+.footer a:hover{color:var(--accent);transform:translateX(3px)}
+.footer p{font-size:.9rem;color:#9aa0bb;margin:.6rem 0 0;max-width:32em}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b91ad}
+
+/* 弹窗 / Toast / 回到顶部 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,23,36,.62);display:none;place-items:center;z-index:80;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;padding:1.6rem 1.7rem;width:min(520px,100%);box-shadow:var(--shadow-lg);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem}
+.modal-box .close{float:right;border:0;background:#eef0fb;color:var(--ink-soft);width:32px;height:32px;border-radius:50%;font-size:1rem}
+.modal-box .close:hover{background:var(--brand);color:#fff}
+.field{margin-bottom:.8rem}
+.field label{display:block;font-size:.85rem;color:var(--ink-soft);margin-bottom:.3rem;font-weight:600}
+.field input,.field textarea{width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:.92rem;background:#fafaff}
+.field textarea{min-height:88px;resize:vertical}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1b1f2e;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:95;
+  box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;z-index:60;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.spotlight,.cta{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .menu{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:.15rem;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.75rem .8rem;border-radius:12px;font-size:.97rem}
+  .stat b{font-size:1.5rem}
+  .hero-badge{left:50%;transform:translateX(-50%);bottom:-18px;white-space:nowrap}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.6rem 1.2rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .grid-works{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="麻花星空九一 首页">
+      <span class="logo-mark" aria-hidden="true">九一</span>
+      <span>麻花星空九一<small>MAGIC · MOTION · MV</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#works" class="active">作品展映</a></li>
+        <li><a href="#behind">幕后花絮</a></li>
+        <li><a href="#team">主创团队</a></li>
+        <li><a href="#review">口碑与数据</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">预约洽谈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">麻花传剧原创MV · 剧情向音乐影像</span>
+        <h1 id="hero-title">麻花星空九一：让每一支<em>麻花传剧原创MV</em>都有完整的故事呼吸</h1>
+        <p class="lead">麻花星空九一是一支专注剧情向原创音乐影像的创作团队。自二〇一六年起，我们把麻花传剧的叙事骨架与原创MV的视听语言合在一起，用镜头、旋律与表演共同完成一支可以独立成立的短片。十年间累计完成原创MV作品一百三十七支，合作音乐人逾两百位，作品以「短、密、有回响」被观众记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览完整作品集 →</a>
+          <a class="btn btn-ghost" href="#behind">看幕后放映花絮</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>137</b><span>原创MV成片</span></div>
+          <div class="stat"><b>218</b><span>合作音乐人</span></div>
+          <div class="stat"><b>4,600万</b><span>全网累计播放</span></div>
+          <div class="stat"><b>9.1</b><span>观众口碑评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1100&q=70" alt="麻花星空九一拍摄现场，灯光师在舞台上为原创MV布光" loading="eager">
+        <div class="hero-badge">
+          <b>2026</b>
+          <span>新季「夜航」<br>四支MV正在后期</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品展映 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">WORKS</span>
+        <h2 id="works-title">麻花传剧原创MV作品展映</h2>
+        <p>按题材筛选你感兴趣的作品。每支麻花传剧原创MV都在三到六分钟内完成一次情绪转折，反复观看时，你会注意到藏在画面里的第二层线索。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="urban" aria-pressed="false">都市夜行</button>
+        <button class="chip" data-filter="nostalgia" aria-pressed="false">旧日回望</button>
+        <button class="chip" data-filter="scifi" aria-pressed="false">星空科幻</button>
+        <button class="chip" data-filter="heal" aria-pressed="false">治愈日常</button>
+      </div>
+
+      <div class="grid-works" id="workGrid">
+        <article class="work" data-cat="scifi">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="麻花星空九一科幻原创MV《第九次日落》的星空夜景主视觉" loading="lazy">
+            <span class="dur">04:52</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-tags"><span>星空科幻</span><span>长镜头</span></div>
+            <h3>《第九次日落》麻花传剧原创MV</h3>
+            <div class="meta">导演：林牧野 · 音乐：霜河乐队 · 2026</div>
+            <p>一个宇航员在第九次目睹同一轮日落后，才明白自己被困在思念的循环里。全片以一镜到底串联三层空间。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-like aria-pressed="false">♡ 点赞 <span>128</span></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="urban">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="都市夜景原创MV《末班地铁》中站台灯光下的男女主角" loading="lazy">
+            <span class="dur">03:41</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-tags"><span>都市夜行</span><span>群像</span></div>
+            <h3>《末班地铁》麻花传剧原创MV</h3>
+            <div class="meta">导演：周予安 · 音乐：阿岭 · 2026</div>
+            <p>末班车厢里七个陌生人各自低头，只有一位在记笔记。当副歌响起，所有人都抬起了头——他们其实都知道彼此。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-like aria-pressed="false">♡ 点赞 <span>96</span></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="nostalgia">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="旧日回望题材原创MV《旧信》的窗边黄昏场景" loading="lazy">
+            <span class="dur">05:06</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-tags"><span>旧日回望</span><span>手绘转场</span></div>
+            <h3>《旧信》麻花传剧原创MV</h3>
+            <div class="meta">导演：苏见招 · 音乐：南枝 · 2025</div>
+            <p>一封信从书页里滑落，女孩沿着字迹走回少年时代。手绘与实景交替的四次转场，是全片最被讨论的设计。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-like aria-pressed="false">♡ 点赞 <span>154</span></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="heal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?auto=format&fit=crop&w=800&q=70" alt="治愈日常原创MV《午后三点》里咖啡馆窗边的光影" loading="lazy">
+            <span class="dur">03:18</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-tags"><span>治愈日常</span><span>自然光</span></div>
+            <h3>《午后三点》麻花传剧原创MV</h3>
+            <div class="meta">导演：林牧野 · 音乐：小满 · 2025</div>
+            <p>全片不使用人工补光。摄影师用一块反光板追着太阳跑了六个小时，只为一个「不着急」的下午。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-like aria-pressed="false">♡ 点赞 <span>87</span></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="scifi">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=70" alt="星空科幻原创MV《星轨邮差》中仰拍银河的画面" loading="lazy">
+            <span class="dur">04:27</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-tags"><span>星空科幻</span><span>实景特效</span></div>
+            <h3>《星轨邮差》麻花传剧原创MV</h3>
+            <div class="meta">导演：周予安 · 音乐：霜河乐队 · 2025</div>
+            <p>在海拔三千米的高原夜拍，用延时摄影叠合真人表演。全片五十四秒的星空段落只做了两遍就收工。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-like aria-pressed="false">♡ 点赞 <span>211</span></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="urban">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="都市夜行原创MV《霓虹取景框》的街头人群与招牌" loading="lazy">
+            <span class="dur">04:05</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-tags"><span>都市夜行</span><span>手持跟拍</span></div>
+            <h3>《霓虹取景框》麻花传剧原创MV</h3>
+            <div class="meta">导演：苏见招 · 音乐：阿岭 · 2024</div>
+            <p>一台旧相机，三次街头偶遇。跟拍组在雨里走了十一公里，把「擦肩」拍成了一条完整的情绪线。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-like aria-pressed="false">♡ 点赞 <span>142</span></button>
+              <button class="icon-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到对应题材的作品，试试其他筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 幕后花絮 -->
+  <section id="behind" class="alt" aria-labelledby="behind-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">BEHIND THE SCENE</span>
+        <h2 id="behind-title">一支麻花传剧原创MV是怎样完成的</h2>
+        <p>从一句歌词到一次放映，麻花星空九一坚持把流程拆到最小颗粒度。下面是一个真实项目《第九次日落》的推进节奏，也是我们后来所有作品的参考模板。</p>
+      </div>
+      <div class="spotlight">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=70" alt="麻花星空九一摄制组在夜间外景地架设轨道与灯光设备" loading="lazy">
+          <figcaption>《第九次日落》第二夜场：轨道、摇臂与六盏柔光灯，为了配合日出前二十分钟的蓝调时刻。</figcaption>
+        </figure>
+        <div>
+          <ol class="timeline">
+            <li><b>第一步 · 拆歌</b><span>与音乐人一起把副歌拆成四个情绪台阶，确定每个台阶对应的一句动作。</span></li>
+            <li><b>第二步 · 定镜头</b><span>先写好镜头清单，再决定演员与场景。我们相信先有镜头语言，才有表演。</span></li>
+            <li><b>第三步 · 试拍与调色</b><span>正式开机前拍三组试片，把色温、饱和度与声音层次全部对齐。</span></li>
+            <li><b>第四步 · 剪辑与混音</b><span>剪辑师先粗剪一版无对白的版本，用纯粹的画面测试故事能否成立。</span></li>
+            <li><b>第五步 · 放映与反馈</b><span>小范围放映，收集二十位观众的第一反应，再做最后一轮微调。</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主创 -->
+  <section id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CREW</span>
+        <h2 id="team-title">麻花星空九一主创团队</h2>
+        <p>四位核心成员，分工交叉、相互补位。每一支麻花传剧原创MV的署名，都从这份名单开始。</p>
+      </div>
+      <div class="team">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="麻花星空九一导演林牧野的肖像照" loading="lazy">
+          <div class="mb">
+            <h3>林牧野</h3>
+            <div class="role">总导演 / 视觉统筹</div>
+            <p>擅长在有限时长里制造情绪转折，《第九次日落》一镜到底的设计者。</p>
+            <button class="small-btn" data-member="林牧野|总导演 / 视觉统筹|曾担任多届原创MV展映单元评审，主张「镜头先于歌词」，作品以清晰的视觉逻辑著称。">查看简介</button>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="麻花星空九一副导演周予安的肖像照" loading="lazy">
+          <div class="mb">
+            <h3>周予安</h3>
+            <div class="role">副导演 / 现场调度</div>
+            <p>带队执行过四十余支外景MV，最擅长在突发天气里把拍摄计划重排成更好的版本。</p>
+            <button class="small-btn" data-member="周予安|副导演 / 现场调度|负责多支都市与科幻题材作品的现场执行，以精准的时间管理闻名，是团队里最可靠的「移动制片表」。">查看简介</button>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="麻花星空九一摄影指导苏见招的肖像照" loading="lazy">
+          <div class="mb">
+            <h3>苏见招</h3>
+            <div class="role">摄影指导</div>
+            <p>偏爱自然光与长焦压缩空间，认为「克制」是MV摄影最重要的美德。</p>
+            <button class="small-btn" data-member="苏见招|摄影指导|擅长手绘与实景之间的转场衔接，作品《旧信》《霓虹取景框》成为团队影像语言的代表样本。">查看简介</button>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="麻花星空九一音乐总监霜河的肖像照" loading="lazy">
+          <div class="mb">
+            <h3>霜河</h3>
+            <div class="role">音乐总监 / 声音设计</div>
+            <p>把环境声当作乐器使用，为每支作品单独设计一套声音层次。</p>
+            <button class="small-btn" data-member="霜河|音乐总监 / 声音设计|负责全部作品的声音架构与混音，主张「画面结束以后，耳朵还要记得三秒」，擅长用环境音替代部分配器。">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑与数据 -->
+  <section id="review" class="alt" aria-labelledby="review-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">VOICES</span>
+        <h2 id="review-title">观众与合作方怎么说</h2>
+        <p>口碑来自一次次放映现场。以下评价摘自麻花星空九一历年展映后的观众留言与合作伙伴反馈。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>第一次看《星轨邮差》时以为只是一支星空题材MV，看到结尾才发现整支片子都在讲一封寄不出的信。麻花传剧原创MV的叙事密度，确实和普通MV不一样。</p>
+          <cite>—— 观众留言 · 江岸</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>和麻花星空九一合作的感觉是「被说服」。他们不会直接说这样拍更好，而是把三种方案的节奏都剪出来给你看，然后你自己就会选对的那一版。</p>
+          <cite>—— 音乐厂牌负责人 · 何弦</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>《午后三点》那支片子我看了很多遍。没有激烈的情节，但每次看到窗边的光挪过桌角，都会想再坐一会儿。这种克制很难得。</p>
+          <cite>—— 观众留言 · 苏木</cite>
+        </blockquote>
+      </div>
+      <div class="attr-grid">
+        <div class="attr"><b>96.4%</b><span>观众完整看完率（站内播放数据）</span></div>
+        <div class="attr"><b>3.8次</b><span>单支作品平均回看次数</span></div>
+        <div class="attr"><b>42天</b><span>单支原创MV平均制作周期</span></div>
+        <div class="attr"><b>18城</b><span>已完成线下放映的城市数量</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS</span>
+        <h2 id="news-title">麻花星空九一最新动态</h2>
+        <p>新作进度、展映排期与团队消息，都在这里更新。点击卡片右下角可复制该条动态的分享链接。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>新季「夜航」四支原创MV进入混音阶段</h3>
+          <p>新一季作品《潮汐钟》《候鸟驿站》《玻璃走廊》《夜航》已完成画面终剪，声音设计由霜河负责，预计十二月陆续发布。四支作品共享同一套色彩基准，放在一起看会有连续的时间感。</p>
+          <button class="icon-btn copy-link" data-copy="https://www.mahuaxingkong91.com/news/yehang-2026">🔗 复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-16">2026-11-16</time>
+          <h3>《第九次日落》入围年度原创影像展播单元</h3>
+          <p>《第九次日落》凭一镜到底的镜头设计入围年度原创影像展播单元，评审给出的评语是「在四分钟里完成了空间与时间的双重折叠」。影片将于十二月在三个城市进行线下放映。</p>
+          <button class="icon-btn copy-link" data-copy="https://www.mahuaxingkong91.com/news/ninth-sunset-award">🔗 复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>麻花传剧原创MV工作坊开放第二期报名</h3>
+          <p>面向独立音乐人与影像爱好者的三日工作坊开放报名，内容包括拆歌、镜头清单、现场调度与基础调色四个模块。每期仅开放二十个名额，报名需提交一段一分钟内的短片。</p>
+          <button class="icon-btn copy-link" data-copy="https://www.mahuaxingkong91.com/news/workshop-2">🔗 复制链接</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-22">2026-10-22</time>
+          <h3>《旧信》手绘转场幕后特辑上线</h3>
+          <p>幕后特辑记录了四位画师在四十天内完成十四组手绘稿的全过程。特辑中还公开了实景与手绘之间的对位法：每一处转场都对应歌词里的一个具体名词，而不是随机的画面切换。</p>
+          <button class="icon-btn copy-link" data-copy="https://www.mahuaxingkong91.com/news/old-letter-bts">🔗 复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于麻花传剧原创MV的常见问题</h2>
+        <p>合作前常被问到的问题整理在这里，如需进一步沟通可以直接在页面下方预约洽谈。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支麻花传剧原创MV的制作周期是多久？<span class="plus">+</span></button>
+          <div class="faq-a"><p>从拆歌到成片，常规作品的平均周期为四十二天左右。其中前期策划与镜头清单约十天，拍摄两到三天，剪辑与声音设计约两周，剩余时间用于调色、字幕与放映反馈修正。如果涉及外景气候窗口或特殊场景搭建，周期会相应延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花传剧原创MV和普通MV的核心区别在哪里？<span class="plus">+</span></button>
+          <div class="faq-a"><p>普通MV多以歌手表演和画面氛围为主，而麻花传剧原创MV要求在有限的时长里呈现完整的人物动机与情绪转折。我们会在副歌位置安排明确的情节推进，并保证结尾留有余味，让观众愿意回看第二遍去确认第一遍错过的细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">独立音乐人可以申请合作吗？需要准备什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。我们每季会保留两个名额用于支持独立音乐人。申请时请准备歌曲的完整音频、一份简短的文字说明，以及你希望影像传达的核心情绪。不需要提前准备分镜，但请说明你希望观众看完后记住哪一句话或哪一个画面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下放映如何预约？可以带朋友一起吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>每场放映一般开放三十至五十个座位，通过页面下方的预约表单登记即可，我们会按登记顺序发送入场信息。每份登记默认可携带一位同行者，如需增加名额请在备注中说明，现场视余位安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品发布后可以用于商业平台投放吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。合作项目在签署授权范围后，可在约定的平台与期限内使用。我们保留作品在团队官方渠道用于展映与资料展示的权利，如有特殊要求可在合作初期约定清楚，避免后续分歧。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">预约放映，或者聊聊你的下一支原创MV</h2>
+          <p>留下联系方式，我们会在两个工作日内回复。无论你手上是一首还没编完的demo，还是一份已经画好草图的分镜，都可以从一次具体的对话开始。</p>
+          <form class="form-row" id="bookForm" novalidate>
+            <label class="sr-only" for="email" style="position:absolute;left:-9999px">邮箱</label>
+            <input id="email" type="email" placeholder="你的邮箱，例如 hello@example.com" aria-label="你的邮箱" required>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+        <aside class="cta-side">
+          <h3>你可以获得什么</h3>
+          <ul>
+            <li>近期放映场次与入场信息</li>
+            <li>新作发布前的试看邀请</li>
+            <li>原创MV合作的初步报价与档期</li>
+            <li>工作坊与幕后特辑的更新提醒</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>麻花星空九一</h4>
+        <p>专注剧情向原创音乐影像的创作团队，以麻花传剧原创MV为核心作品形态，致力于让每一支短片都具备独立的叙事价值与长久的观看寿命。</p>
+      </div>
+      <div>
+        <h4>作品与团队</h4>
+        <a href="#works">麻花传剧原创MV作品集</a>
+        <a href="#behind">幕后花絮与制作流程</a>
+        <a href="#team">主创团队介绍</a>
+        <a href="#review">观众口碑与数据</a>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <a href="#news">最新动态</a>
+        <a href="#faq">常见问题</a>
+        <a href="#join">预约放映与合作</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <a href="mailto:hello@mahuaxingkong91.com">hello@mahuaxingkong91.com</a>
+        <a href="#join">杭州 · 影像工作室</a>
+        <a href="#news">工作日 10:00 – 19:00</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻花星空九一 · 原创MV创作机构</span>
+      <span>保留所有权利 · 浙ICP备00000000号</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">主创简介</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 顶部进度条 + 回到顶部 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop || document.body.scrollTop;
+    var max = h.scrollHeight - h.clientHeight;
+    progress.style.width = (max > 0 ? (scrolled / max) * 100 : 0) + '%';
+    if(scrolled > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前锚点高亮 */
+  var links = Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品题材筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.dataset.cat === f);
+        w.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.style.display = shown === 0 ? 'block' : 'none';
+      showToast(shown === 0 ? '该题材暂无作品' : '已筛选出 ' + shown + ' 支作品');
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    if(like){
+      var num = like.querySelector('span');
+      var cur = parseInt(num.textContent, 10);
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      num.textContent = on ? cur + 1 : cur - 1;
+      like.firstChild.textContent = on ? '❤ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '已为这支作品点赞' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('[data-fav]');
+    if(fav){
+      var onFav = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', onFav ? 'true' : 'false');
+      fav.textContent = onFav ? '★ 已收藏' : '☆ 收藏';
+      showToast(onFav ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy]');
+    if(!btn) return;
+    var text = btn.dataset.copy;
+    function done(){ showToast('链接已复制到剪贴板'); btn.textContent = '✓ 已复制'; setTimeout(function(){ btn.textContent = '🔗 复制链接'; }, 1800); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.plus').textContent = open ? '+' : '+';
+    });
+  });
+
+  /* 主创简介弹窗 */
+  var modal = document.getElementById('memberModal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-member]');
+    if(btn){
+      var parts = btn.dataset.member.split('|');
+      modalTitle.textContent = parts[0] + ' · ' + parts[1];
+      modalBody.textContent = parts[2];
+      modal.classList.add('show');
+      return;
+    }
+    if(e.target.closest('[data-close]') || e.target === modal){
+      modal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById('bookForm');
+  var email = document.getElementById('email');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.style.color = '#ffd79a';
+      formMsg.textContent = '请输入有效的邮箱地址，方便我们回传入场信息。';
+      email.focus();
+      return;
+    }
+    formMsg.style.color = '#ffb64d';
+    formMsg.textContent = '预约已收到，我们会在两个工作日内与你联系。';
+    showToast('预约提交成功');
+    form.reset();
+  });
+})();
+</script>
+</body>
+  </html>
